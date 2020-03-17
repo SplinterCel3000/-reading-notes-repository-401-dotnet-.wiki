@@ -1,6 +1,6 @@
 [Article referenced ](https://stackify.com/unit-testing-basics-best-practices/)
 
-**What unit testing isn't. **
+**What unit testing isn't.**
 
 - Not all tests are unit tests. 
 - Unit tests aren't just things in a database or something that reads from a disk. 
