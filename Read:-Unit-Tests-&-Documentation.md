@@ -31,3 +31,33 @@
             `throw new InvalidOperationException();`
     `}`
 `}`
+
+
+**Unit testing best practices**
+1. Arrange, Act, Assert
+- Arrange what you need to run the experiment
+- invoke the add method and capture the result
+-general category of action that you cannont omit and have a unit test
+
+2. One Assert Per Test Method
+- Make sure you dont bloat or over use one test. 
+- using only one test isnt the best way to do this.
+- more than one test isnt bad. 
+
+3. Avoid Test Interdependence
+- Each test should handle its own setup and tear down. 
+- Ordering is very important. 
+- tests can run in parallel 
+
+4. Keep It Short, Sweet, and Visible
+- keep tests short and sweet 
+- You should see what is wrong or affected at a glance 
+
+5. Recognize Test Setup Pain as a Smell
+- Tests are a great way to figure out if your code is to complicated or messy
+- If you cant add a test easy maybe re think how your code is written
+
+6. Add Them to the Build
+- If you have multiple builds and any tests fail then the build fails. 
+- Take the failures as a way to slow down and review your code. 
+
