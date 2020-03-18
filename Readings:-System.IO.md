@@ -47,3 +47,41 @@
 
   - CryptoStream – for linking data streams to cryptographic transformations.
 
+
+**Readers and writers**
+
+Readers and writers handle conversion of encoded data/characters so streams can complete tasks
+
+-Here are some commonly used reader and writer classes:
+
+  - BinaryReader and BinaryWriter – for reading and writing primitive data types as binary values.
+
+  - StreamReader and StreamWriter – for reading and writing characters by using an encoding value to convert the characters to and from bytes.
+
+  - StringReader and StringWriter – for reading and writing characters to and from strings.
+
+  - TextReader and TextWriter – serve as the abstract base classes for other readers and writers that read and write characters and strings, but not binary data.
+
+**Asynchronous I/O operations**
+
+- Read/writing large amounts of data can be very resource intensive
+- You should perform these tasks asynchronously if your application needs to remain responsive to the user.
+
+**Compression** 
+
+Compression refers to the process of reducing file size. 
+
+- The following classes are frequently used when compressing and decompressing files and streams:
+
+  - ZipArchive – for creating and retrieving entries in the zip archive.
+
+  - ZipArchiveEntry – for representing a compressed file.
+
+  - ZipFile – for creating, extracting, and opening a compressed package.
+
+  - ZipFileExtensions – for creating and extracting entries in a compressed package.
+
+  - DeflateStream – for compressing and decompressing streams using the Deflate algorithm.
+
+  - GZipStream – for compressing and decompressing streams in gzip data format.
+
