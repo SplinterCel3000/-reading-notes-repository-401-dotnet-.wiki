@@ -17,3 +17,17 @@ Abstraction
 - Abstract cannot create objects - template for another class 
 - Concrete you can 
 
+
+Polymorphism 
+- to change the behaviors and values of the selected methods 
+  - Concrete: regular method to be used
+  - Abstract: define signature must override 
+  - Virtual: define behavior optional to override 
+
+Encapsulation 
+- group together specific information for re usability or access requirements 
+  - Public: everyone
+  - Private: only the class itself
+  - Protected: the class its derived from
+  - Internal: the assembly
+  - Protected internal the assembly and derived assemblies 
